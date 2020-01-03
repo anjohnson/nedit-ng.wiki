@@ -1,4 +1,4 @@
-This Wiki is Andrew's workspace for converting the Nedit help text to Markdown.
+# Help Page Index (Home)
 
 * [Getting Started](01)
 * [Selecting Text](02)
