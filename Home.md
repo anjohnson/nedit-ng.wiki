@@ -29,7 +29,7 @@ This Wiki is Andrew's workspace for converting the Nedit help text to Markdown.
 * [Action Routines](27)
 * [Customizing NEdit](28)
 * [Preferences](29)
-* [X Resources](30)
+* [Config Entries](30)
 * [Key Bindings](31)
 * [Highlighting Patterns](32)
 * [Smart Indent Macros](33)
